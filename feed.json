@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at_unix": 1794346409,
+  "generated_at_unix": 1795177194,
   "source_label": "BIR",
   "notices": [
+    {
+      "external_id": "bir:rmo:2026:031",
+      "kind": "RMO",
+      "title": "RMO No. 31-2026",
+      "summary": "Assumption of duty of ROLANDO T. LIGON, JR. as Commissioner of Internal Revenue",
+      "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RMO%20No.%2031-2026_redacted.pdf",
+      "published_at_unix": 1794499200,
+      "month_bucket": "2026-11"
+    },
     {
       "external_id": "bir:rmc:2026:118",
       "kind": "RMC",
