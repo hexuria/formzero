@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at_unix": 1795177194,
+  "generated_at_unix": 1796299722,
   "source_label": "BIR",
   "notices": [
+    {
+      "external_id": "bir:rmc:2026:119",
+      "kind": "RMC",
+      "title": "RMC No. 119-2026",
+      "summary": "Circularizing the Additional List of Personal Equity and Retirement Account (PERA) Unit Investment Trust Funds (UITFs) Duly Approved by the Bangko Sentral ng Pilipinas (BSP)",
+      "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RMC%20No.%20119-2026_redacted.pdf",
+      "published_at_unix": 1796227200,
+      "month_bucket": "2026-12"
+    },
     {
       "external_id": "bir:rmo:2026:031",
       "kind": "RMO",
