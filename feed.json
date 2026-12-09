@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at_unix": 1796299722,
+  "generated_at_unix": 1796796974,
   "source_label": "BIR",
   "notices": [
+    {
+      "external_id": "bir:rmc:2026:121",
+      "kind": "RMC",
+      "title": "RMC No. 121-2026",
+      "summary": "Amending Certain Provisions of RMC No. 010-2026 on the Filing of Return and Payment of Donor's Tax for Donations Consisting Purely of Cash",
+      "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RMC%20No.%20121-2026_redacted.pdf",
+      "published_at_unix": 1796745600,
+      "month_bucket": "2026-12"
+    },
+    {
+      "external_id": "bir:rmc:2026:120",
+      "kind": "RMC",
+      "title": "RMC No. 120-2026",
+      "summary": "Circularizing the Personal Equity and Retirement Account (PERA) Time Deposit (TD) Duly Approved by the Bangko Sentral ng Pilipinas (BSP).",
+      "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RMC%20No.%20120-2026_redacted.pdf",
+      "published_at_unix": 1796745600,
+      "month_bucket": "2026-12"
+    },
     {
       "external_id": "bir:rmc:2026:119",
       "kind": "RMC",
