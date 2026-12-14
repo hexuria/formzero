@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at_unix": 1796796974,
+  "generated_at_unix": 1797241505,
   "source_label": "BIR",
   "notices": [
+    {
+      "external_id": "bir:rmo:2026:032",
+      "kind": "RMO",
+      "title": "RMO No. 32-2026",
+      "summary": "Suspension of All Audit and Other Field Operations of the Bureau of Internal Revenue Effective December 16, 2026",
+      "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RMO%20No.%2032-2026-redacted.pdf",
+      "published_at_unix": 1797177600,
+      "month_bucket": "2026-12"
+    },
     {
       "external_id": "bir:rmc:2026:121",
       "kind": "RMC",
@@ -153,7 +162,7 @@
       "title": "RMC No. 110-2026",
       "summary": "Prescribing the Accreditation, Technical, Operational, Security, Data Governance, Institutional, Legal, and Continuing Compliance Requirements for Electronic Invoicing Solutions of Electronic Invoicing Service Providers (ESPs)",
       "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RMC%20No.%20110-2026_redacted.pdf",
-      "published_at_unix": 1791820800,
+      "published_at_unix": 1791734400,
       "month_bucket": "2026-10"
     },
     {
