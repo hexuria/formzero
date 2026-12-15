@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at_unix": 1797241505,
+  "generated_at_unix": 1797318684,
   "source_label": "BIR",
   "notices": [
+    {
+      "external_id": "bir:rmc:2026:122",
+      "kind": "RMC",
+      "title": "RMC No. 122-2026",
+      "summary": "Extension of Deadlines for the Filing of BIR Form Nos. 2000 and 2000-OT and Payment of Corresponding Taxes Due Thereon",
+      "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RMC%20No.%20122-2026_redacted.pdf",
+      "published_at_unix": 1797264000,
+      "month_bucket": "2026-12"
+    },
     {
       "external_id": "bir:rmo:2026:032",
       "kind": "RMO",
