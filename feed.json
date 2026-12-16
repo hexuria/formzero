@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at_unix": 1797318684,
+  "generated_at_unix": 1797395792,
   "source_label": "BIR",
   "notices": [
+    {
+      "external_id": "bir:rmo:2026:033",
+      "kind": "RMO",
+      "title": "RMO No. 33-2026",
+      "summary": "Prescribing the Policies, Guidelines and Procedures on Taxpayer Classification and Reclassification under the Ease of Paying Taxes (EOPT) Act",
+      "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RMO%20No.%2033-2026_redacted.pdf",
+      "published_at_unix": 1797350400,
+      "month_bucket": "2026-12"
+    },
     {
       "external_id": "bir:rmc:2026:122",
       "kind": "RMC",
