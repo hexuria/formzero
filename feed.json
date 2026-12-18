@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at_unix": 1797395792,
+  "generated_at_unix": 1797588658,
   "source_label": "BIR",
   "notices": [
+    {
+      "external_id": "bir:rmc:2026:123",
+      "kind": "RMC",
+      "title": "RMC No. 123-2026",
+      "summary": "Extension of Deadline for Compliance with the Mandatory Issuance of Electronic Invoice by Covered Taxpayers Under Revenue Regulations No. 11-2025, as Amended",
+      "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RMC%20No.%20123-2026-redacted.pdf",
+      "published_at_unix": 1797523200,
+      "month_bucket": "2026-12"
+    },
     {
       "external_id": "bir:rmo:2026:033",
       "kind": "RMO",

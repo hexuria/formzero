@@ -2703,6 +2703,35 @@
         ]
       }
     },
+    "bir:rmc:2026:123": {
+      "pdfSha256": "3e2760a93076edfd88ffa452eb8e4e27475191188ceca0e2279f270107f69bae",
+      "pdfBytes": 130883,
+      "firstSeenAtUnix": 1797588658,
+      "extractedAtUnix": 1797588658,
+      "feedRev": 8,
+      "extraction": {
+        "externalId": "bir:rmc:2026:123",
+        "headerDateIssued": "2027-04-30",
+        "globalExtendedDate": null,
+        "window": null,
+        "statedOfficeCount": null,
+        "rdos": [],
+        "rdoCodes": [],
+        "rows": [],
+        "needsManualReview": false,
+        "notes": [
+          "text layer: 3994 characters over 2 page(s)",
+          "page-1 letterhead issue date: 2027-04-30",
+          "no circular-level extended date found in the prose; rows with a damaged extended column cannot fall back to one",
+          "no stated extension window found in the prose",
+          "RDO references: 0 matched, 0 distinct office(s), 0 emitted code(s) after lettered expansion",
+          "no RDO scope resolved — an unscoped nationwide override is forbidden in v1, so no override can be emitted for this circular",
+          "office-count invariant: the prose states no count, nothing to compare",
+          "deadline table: 0 block(s), 0 with a printed date pair, 0 recorded against the circular window, 0 flagged for review",
+          "no deadline-table blocks were found; the table header may have moved"
+        ]
+      }
+    },
     "bir:rmo:2026:001": {
       "pdfSha256": null,
       "pdfBytes": null,
