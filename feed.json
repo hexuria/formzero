@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at_unix": 1797588658,
+  "generated_at_unix": 1797852055,
   "source_label": "BIR",
   "notices": [
+    {
+      "external_id": "bir:rmo:2026:034",
+      "kind": "RMO",
+      "title": "RMO No. 34-2026",
+      "summary": "Prescribing the Policies for the Issuance and Administration of the Permit to Issue Electronic Invoice",
+      "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RMO%20No.%2034-2026_redacted_compressed_compressed.pdf",
+      "published_at_unix": 1797782400,
+      "month_bucket": "2026-12"
+    },
     {
       "external_id": "bir:rmc:2026:123",
       "kind": "RMC",
