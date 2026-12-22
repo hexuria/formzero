@@ -1,14 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at_unix": 1797852055,
+  "generated_at_unix": 1797936874,
   "source_label": "BIR",
   "notices": [
+    {
+      "external_id": "bir:rr:2026:008",
+      "kind": "RR",
+      "title": "RR No. 8-2026",
+      "summary": "Amending Section 8 of Revenue Regulations No. 004-2026 relative to the period of availment thereof",
+      "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RR%20No.%208-2026_redacted.pdf",
+      "published_at_unix": 1797868800,
+      "month_bucket": "2026-12"
+    },
     {
       "external_id": "bir:rmo:2026:034",
       "kind": "RMO",
       "title": "RMO No. 34-2026",
       "summary": "Prescribing the Policies for the Issuance and Administration of the Permit to Issue Electronic Invoice",
-      "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RMO%20No.%2034-2026_redacted_compressed_compressed.pdf",
+      "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RMO%20No.%2034-2026_redacted%20(1).pdf",
       "published_at_unix": 1797782400,
       "month_bucket": "2026-12"
     },
