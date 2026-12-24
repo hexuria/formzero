@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at_unix": 1797936874,
+  "generated_at_unix": 1798145805,
   "source_label": "BIR",
   "notices": [
+    {
+      "external_id": "bir:rmc:2026:124",
+      "kind": "RMC",
+      "title": "RMC No. 124-2026",
+      "summary": "Circularizing Executive Order No. 132, Series of 2026, Entitled \"Temporarily Suspending the Excise Taxes on Specific Petroleum Products Pursuant to Section 148 of Republic Act No. 8424, or the National Internal Revenue Code of 1997, as amended\"",
+      "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RMC%20No.%20124-2026-redacted.pdf",
+      "published_at_unix": 1798041600,
+      "month_bucket": "2026-12"
+    },
     {
       "external_id": "bir:rr:2026:008",
       "kind": "RR",
