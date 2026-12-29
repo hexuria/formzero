@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at_unix": 1798145805,
+  "generated_at_unix": 1798544992,
   "source_label": "BIR",
   "notices": [
+    {
+      "external_id": "bir:rmc:2026:125",
+      "kind": "RMC",
+      "title": "RMC No. 125-2026",
+      "summary": "Extension of the Deadline for Enrollment in the Enhanced Electronic Documentary Stamp Tax (eDST) System",
+      "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/RMC%20No.%20125-2026_redacted.pdf",
+      "published_at_unix": 1798473600,
+      "month_bucket": "2026-12"
+    },
     {
       "external_id": "bir:rmc:2026:124",
       "kind": "RMC",
